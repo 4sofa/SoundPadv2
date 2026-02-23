@@ -1,0 +1,13 @@
+# Ignorar o peso pesado do Rust
+src-tauri/target/
+target/
+**/*.rs.bk
+
+# Ignorar Node e Logs
+node_modules/
+npm-debug.log
+
+# Ignorar configs de sistema
+.DS_Store
+Thumbs.db
+.vscode/
